@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Clone - Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-content">
+      <div class="nav-left">
+        <h1 class="logo">NETFLIX</h1>
+        <ul class="nav-links">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">TV Shows</a></li>
+          <li><a href="#">Movies</a></li>
+          <li><a href="#">My List</a></li>
+        </ul>
+      </div>
+      <div class="nav-right">
+        <span id="userName" class="user-name"></span>
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="hero" id="heroBanner">
+    <div class="hero-content">
+      <h2 class="hero-title" id="heroTitle"></h2>
+      <p class="hero-overview" id="heroOverview"></p>
+      <div class="hero-buttons">
+        <button class="btn-play">▶ Play</button>
+        <button class="btn-info">ℹ More Info</button>
+      </div>
+    </div>
+    <div class="hero-fade"></div>
+  </section>
+
+  <!-- Movie Rows -->
+  <div class="movie-container">
+    <div class="movie-row">
+      <h3 class="row-title">Trending Now</h3>
+      <div class="row-posters" id="trendingRow"></div>
+    </div>
+
+    <div class="movie-row">
+      <h3 class="row-title">Top Rated</h3>
+      <div class="row-posters" id="topRatedRow"></div>
+    </div>
+
+    <div class="movie-row">
+      <h3 class="row-title">Popular</h3>
+      <div class="row-posters" id="popularRow"></div>
+    </div>
+  </div>
+
+  <!-- Movie Modal -->
+  <div id="movieModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
